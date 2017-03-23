@@ -1,13 +1,13 @@
 Welcome to the 3d_chattanooga wiki!
 Standing up a 3D data Crowd Sourced Ecosystem
 
-Name the Project
-Acquire Domain Name
-Identify Agitators
-Define Scope of Project
-In - 3D representations of man made objects
-Buildings
-Monuments
+* Name the Project
+   * Acquire Domain Name
+* Identify Agitators
+* Define Scope of Project
+   * In - 3D representations of man made objects
+      * Buildings
+      * Monuments
 Bridges
 ?? Tunnels
 ??? - 3D representations of natural objects
